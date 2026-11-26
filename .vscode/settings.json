@@ -1,0 +1,7 @@
+{
+  "python.analysis.extraPaths": [
+    "./Task2/src",
+    "./Task3/src",
+    "./Task4/src"
+  ]
+}

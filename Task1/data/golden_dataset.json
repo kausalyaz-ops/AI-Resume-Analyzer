@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Q01",
+    "question": "How many days of Annual Leave does an employee get each year?",
+    "ground_truth": "Employees are entitled to 12 days of Annual Leave per year."
+  },
+  {
+    "id": "Q02",
+    "question": "What is the yearly annual leave allowance?",
+    "ground_truth": "Employees receive 12 Annual Leave days per year."
+  },
+  {
+    "id": "Q03",
+    "question": "What is the annual sick leave entitlement?",
+    "ground_truth": "Employees are entitled to 10 days of Sick Leave per year."
+  },
+  {
+    "id": "Q04",
+    "question": "How many Sick Leave days are provided in a year?",
+    "ground_truth": "The policy provides 10 Sick Leave days per year."
+  },
+  {
+    "id": "Q05",
+    "question": "Should I submit a leave application before I take leave?",
+    "ground_truth": "Yes. Employees should apply for leave in advance and obtain approval from their supervisor."
+  },
+  {
+    "id": "Q06",
+    "question": "What do I need to do before taking planned leave?",
+    "ground_truth": "Apply in advance and obtain supervisor approval."
+  },
+  {
+    "id": "Q07",
+    "question": "Do leave requests need management approval?",
+    "ground_truth": "Yes. All leave requests are subject to management approval."
+  },
+  {
+    "id": "Q08",
+    "question": "Who must approve a leave request?",
+    "ground_truth": "All leave requests are subject to management approval."
+  },
+  {
+    "id": "Q09",
+    "question": "Who should I notify if I become sick?",
+    "ground_truth": "The employee should inform their supervisor as soon as possible."
+  },
+  {
+    "id": "Q10",
+    "question": "What should I do when I am ill and cannot work?",
+    "ground_truth": "Inform your supervisor as soon as possible."
+  },
+  {
+    "id": "Q11",
+    "question": "Can I use Sick Leave to attend a medical appointment?",
+    "ground_truth": "Yes. Sick Leave may be used for medical appointments when necessary."
+  },
+  {
+    "id": "Q12",
+    "question": "Are medical visits covered by Sick Leave?",
+    "ground_truth": "Sick Leave may be used for medical appointments when necessary."
+  },
+  {
+    "id": "Q13",
+    "question": "Can I carry unused Annual Leave into a later period?",
+    "ground_truth": "Unused leave may be carried forward according to company policy."
+  },
+  {
+    "id": "Q14",
+    "question": "What happens to annual leave days I do not use?",
+    "ground_truth": "Unused leave may be carried forward according to company policy."
+  },
+  {
+    "id": "Q15",
+    "question": "Do new employees qualify for leave benefits?",
+    "ground_truth": "Yes. Employees are eligible according to company leave policy."
+  },
+  {
+    "id": "Q16",
+    "question": "Are newly hired staff eligible for leave?",
+    "ground_truth": "Yes. Employees are eligible for leave according to company policy."
+  },
+  {
+    "id": "Q17",
+    "question": "Can my leave application be refused?",
+    "ground_truth": "Yes. Leave may be declined based on business requirements."
+  },
+  {
+    "id": "Q18",
+    "question": "Can the company deny a leave request?",
+    "ground_truth": "Yes. Leave may be declined based on business requirements."
+  },
+  {
+    "id": "Q19",
+    "question": "Why does the policy say leave is important?",
+    "ground_truth": "Leave helps employees maintain a healthy work-life balance."
+  },
+  {
+    "id": "Q20",
+    "question": "Does the document give a specific number of days' notice for leave?",
+    "ground_truth": "No specific notice period is stated. The policy says employees should apply in advance."
+  }
+]

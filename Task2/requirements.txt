@@ -4,3 +4,4 @@ langchain-text-splitters
 tiktoken
 sentence-transformers
 numpy
+rank-bm25==0.2.2

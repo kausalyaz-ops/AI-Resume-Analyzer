@@ -1,5 +1,10 @@
 .venv/
+**/.venv/
 .pytest_cache/
+**/.pytest_cache/
 __pycache__/
 **/__pycache__/
+.env
+**/.env
+Task*/results/
 Task2/sample_documents/

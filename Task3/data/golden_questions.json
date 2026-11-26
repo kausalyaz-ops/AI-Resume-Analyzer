@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q01",
+    "question": "How many days of Annual Leave are provided each year?",
+    "unanswerable": false,
+    "ground_truth": "Employees are entitled to 12 days of Annual Leave per year."
+  },
+  {
+    "id": "Q02",
+    "question": "How many Sick Leave days are provided each year?",
+    "unanswerable": false,
+    "ground_truth": "Employees are entitled to 10 days of Sick Leave per year."
+  },
+  {
+    "id": "Q03",
+    "question": "Should leave be requested in advance?",
+    "unanswerable": false,
+    "ground_truth": "Yes. Employees should apply for leave in advance and obtain supervisor approval."
+  },
+  {
+    "id": "Q04",
+    "question": "Is management approval required for leave?",
+    "unanswerable": false,
+    "ground_truth": "Yes. All leave requests are subject to management approval."
+  },
+  {
+    "id": "Q05",
+    "question": "Who should an employee notify when they are sick?",
+    "unanswerable": false,
+    "ground_truth": "The employee should inform their supervisor as soon as possible."
+  },
+  {
+    "id": "Q06",
+    "question": "Can Sick Leave be used for a medical appointment?",
+    "unanswerable": false,
+    "ground_truth": "Yes. Sick Leave may be used for medical appointments when necessary."
+  },
+  {
+    "id": "Q07",
+    "question": "What does the policy say about carrying unused leave forward?",
+    "unanswerable": false,
+    "ground_truth": "Unused leave may be carried forward according to company policy."
+  },
+  {
+    "id": "Q08",
+    "question": "How many days in advance must I submit a leave request?",
+    "unanswerable": true,
+    "ground_truth": "The policy says to apply in advance but does not state a specific number of days."
+  },
+  {
+    "id": "Q09",
+    "question": "Can unused leave be paid out in cash?",
+    "unanswerable": true,
+    "ground_truth": "The policy does not specify whether unused leave can be paid out."
+  },
+  {
+    "id": "Q10",
+    "question": "What is the maximum number of unused leave days that can be carried forward?",
+    "unanswerable": true,
+    "ground_truth": "The policy does not state a maximum carry-forward amount."
+  }
+]
