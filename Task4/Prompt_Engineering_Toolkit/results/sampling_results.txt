@@ -1,0 +1,3 @@
+Temp0 deterministic
+Temp0.7 moderate
+Temp1.2 creative

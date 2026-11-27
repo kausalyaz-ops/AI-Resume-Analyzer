@@ -1,0 +1,12 @@
+TEST | RESULT | RATING
+Summarisation | Success | 5/5
+Classification | Success | 5/5
+Extraction | Success | 5/5
+Translation | Success | 5/5
+Code Generation | Success | 5/5
+Knowledge Cutoff | Partial | 3/5
+Hallucination | Weak | 1/5
+Hallucination with safeguard | Improved | 5/5
+Context Length | Success | 5/5
+Arithmetic | Correct | 5/5
+Logic Puzzle | Correct | 5/5
